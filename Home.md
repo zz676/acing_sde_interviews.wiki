@@ -1,19 +1,10 @@
-Colletions of interview questions, including:
-
-> Data Structures & Algortithms
-
-> Java/Python
-
-> Android
-
-> System Design
-
-> OS
-
-> [Networking](https://github.com/zz676/acing_sde_interviews.wiki.git)
-
-> Database
-
-> Distributed System
-
-> Big Data
+### > [Data Structures & Algortithms](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Java](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Android](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [System Design](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [OS](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Networking](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Database](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Distributed System](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Big Data](https://github.com/zz676/acing_sde_interviews.wiki.git)
+### > [Cloud Computing] (https://github.com/zz676/acing_sde_interviews.wiki.git)
